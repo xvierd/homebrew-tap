@@ -1,6 +1,6 @@
 cask "xdface-notepad" do
-  version "0.1.33"
-  sha256 "91ac64a294de7dd9f7d53360774b9af43933f084ed6817e4c7cbaf01681fea25"
+  version "0.1.34"
+  sha256 "274a1a35d61ad937921ac27f1322165499430df8ec37ff563163a565281ccb3e"
 
   url "https://github.com/xvierd/homebrew-tap/releases/download/notepad-v#{version}/Notepad_#{version}_aarch64.dmg"
   name "Notepad"
